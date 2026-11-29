@@ -146,6 +146,7 @@ The newest category. These tools measure and improve how sites appear in AI answ
 - [CiteLadder](https://github.com/abhij1306/CiteLadder) ![Self-host][Self-host Icon] ![GEO/AI][GEO Icon] ![Active][Active Icon] — Self-hosted tracker of how ChatGPT, Gemini, Claude, and AI Overviews answer buyer questions, with the brands named and pages cited; includes an MCP server. (4★, AGPL-3.0)
 
 - [Traclux](https://github.com/ZaneLau/traclux-probe) ![Self-host][Self-host Icon] ![GEO/AI][GEO Icon] ![Active][Active Icon] — Self-hosted GEO workbench: generate probes with CSSM-HI, execute them against a configured model, and inspect saved answers and brand analysis. (0★, Apache-2.0)
+- [Marmalade](https://github.com/AlexjComeau/marmalade) ![CLI][CLI Icon] ![GEO/AI][GEO Icon] — Local-first AI visibility tracker: asks seven AI engines your buyers' questions, records who gets named and cited, checks whether AI crawlers can read your site, and writes a ranked fix plan. (3★, MIT)
 
 ### llms.txt Infrastructure
 

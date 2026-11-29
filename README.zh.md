@@ -138,6 +138,7 @@
 
 - [CiteLadder](https://github.com/abhij1306/CiteLadder) ![Self-host][Self-host Icon] ![GEO/AI][GEO Icon] ![Active][Active Icon] — 自托管的 AI 搜索可见性追踪器：看 ChatGPT、Gemini、Claude 和 Google AI Overviews 怎么回答买家问题、点名哪些品牌、引用哪些页面，附带 MCP server。(4★, AGPL-3.0)
 - [Traclux](https://github.com/ZaneLau/traclux-probe) ![Self-host][Self-host Icon] ![GEO/AI][GEO Icon] ![Active][Active Icon] — 可自部署的 GEO 工作台：用 CSSM-HI 生成探针，接入配置的模型执行，再查看保存的回答和品牌分析。(0★, Apache-2.0)
+- [Marmalade](https://github.com/AlexjComeau/marmalade) ![CLI][CLI Icon] ![GEO/AI][GEO Icon] — 本地优先的 AI 可见度追踪工具：用买家会问的问题询问七个 AI 引擎，记录哪些品牌被提及和引用，检查 AI 爬虫能否读取你的网站，并生成按优先级排序的修复计划。(3★, MIT)
 
 ### llms.txt 基础设施
 
