@@ -67,6 +67,7 @@ Star counts, activity badges and archive flags are refreshed automatically every
 - [crawlseo](https://github.com/crawlseo/crawlseo) ![Self-host][Self-host Icon] ![Active][Active Icon] — Open-source SEO monitoring: Search Console + crawler + Core Web Vitals in one. (660★, MIT)
 - [seo-audits-toolkit](https://github.com/StanGirard/seo-audits-toolkit) ![CLI][CLI Icon] — Lighthouse and security-header crawler that audits whole sites. (824★)
 - [search-solved-public-seo](https://github.com/searchsolved/search-solved-public-seo) ![CLI][CLI Icon] ![Active][Active Icon] — Collection of practical Python SEO scripts by Lee Foot. (420★)
+- [CrawlObserver](https://github.com/SEObserver/crawlobserver) ![CLI][CLI Icon] ![Self-host][Self-host Icon] — Inspect canonical URLs, internal links and crawl depth in a self-hosted crawler with a REST API. (23★, AGPL-3.0)
 
 ### CI & Performance Budgets
 

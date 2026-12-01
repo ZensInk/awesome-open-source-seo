@@ -59,6 +59,7 @@
 - [crawlseo](https://github.com/crawlseo/crawlseo) ![Self-host][Self-host Icon] ![Active][Active Icon] — 开源 SEO 监控：Search Console + 爬虫 + Core Web Vitals 三合一。(660★, MIT)
 - [seo-audits-toolkit](https://github.com/StanGirard/seo-audits-toolkit) ![CLI][CLI Icon] — Lighthouse + 安全响应头爬虫，整站审计。(824★)
 - [search-solved-public-seo](https://github.com/searchsolved/search-solved-public-seo) ![CLI][CLI Icon] ![Active][Active Icon] — Lee Foot 的实用 Python SEO 脚本集。(420★)
+- [CrawlObserver](https://github.com/SEObserver/crawlobserver) ![CLI][CLI Icon] ![Self-host][Self-host Icon] — 可自行部署的网站爬虫，通过 REST API 查看规范网址、内部链接和抓取深度。(23★, AGPL-3.0)
 
 ### CI 与性能预算
 
