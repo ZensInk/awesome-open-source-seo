@@ -45,8 +45,8 @@
 
 ## 一站式平台
 
-- [open-seo](https://github.com/every-app/open-seo) ![Self-host][Self-host Icon] ![Active][Active Icon] — Semrush 和 Ahrefs 的开源替代，目前最完整的一站式尝试。(25.9k★, MIT)
-- [rankme.fast](https://github.com/SelmiAbderrahim/rankme.fast) ![Self-host][Self-host Icon] ![Active][Active Icon] — 自托管 SEO 平台，早期开发活跃：排名追踪、审计、报告一体。(798★, AGPL-3.0)
+- [open-seo](https://github.com/every-app/open-seo) ![Self-host][Self-host Icon] ![Active][Active Icon] — Semrush 和 Ahrefs 的开源替代，目前最完整的一站式尝试。(29.4k★, MIT)
+- [rankme.fast](https://github.com/SelmiAbderrahim/rankme.fast) ![Self-host][Self-host Icon] ![Active][Active Icon] — 自托管 SEO 平台，早期开发活跃：排名追踪、审计、报告一体。(1k★, AGPL-3.0)
 
 ## 爬虫与站点审计
 
@@ -55,54 +55,54 @@
 - [python-seo-analyzer](https://github.com/sethblack/python-seo-analyzer) ![CLI][CLI Icon] ![Active][Active Icon] — Python 爬虫，抓整站并输出结构问题报告，这个领域最老的项目之一。(1.5k★)
 - [linkinator](https://github.com/JustinBeckwith/linkinator) ![CLI][CLI Icon] ![Active][Active Icon] — 断链检查器，爬网站验证所有链接，作者是 Google 工程师。(1.3k★, MIT)
 - [LibreCrawl](https://github.com/PhialsBasement/LibreCrawl) ![Active][Active Icon] — 免费桌面端 SEO 爬虫，Screaming Frog 的开源替代。(1.1k★, MIT)
-- [seonaut](https://github.com/StJudeWasHere/seonaut) ![Self-host][Self-host Icon] ![Active][Active Icon] — 带网页界面的开源 SEO 审计工具，可自托管。(849★, MIT)
-- [crawlseo](https://github.com/crawlseo/crawlseo) ![Self-host][Self-host Icon] ![Active][Active Icon] — 开源 SEO 监控：Search Console + 爬虫 + Core Web Vitals 三合一。(660★, MIT)
-- [seo-audits-toolkit](https://github.com/StanGirard/seo-audits-toolkit) ![CLI][CLI Icon] — Lighthouse + 安全响应头爬虫，整站审计。(824★)
-- [search-solved-public-seo](https://github.com/searchsolved/search-solved-public-seo) ![CLI][CLI Icon] ![Active][Active Icon] — Lee Foot 的实用 Python SEO 脚本集。(420★)
-- [CrawlObserver](https://github.com/SEObserver/crawlobserver) ![CLI][CLI Icon] ![Self-host][Self-host Icon] — 可自行部署的网站爬虫，通过 REST API 查看规范网址、内部链接和抓取深度。(23★, AGPL-3.0)
-- [mcp-web-validator](https://github.com/AKzar1el/mcp-web-validator) ![CLI][CLI Icon] — 本地 MCP 服务，提供 HTML 和 CSS 校验、技术 SEO 审计，以及元数据、规范网址（canonical）、robots 指令和结构化数据检查。(11★, MIT)
+- [seonaut](https://github.com/StJudeWasHere/seonaut) ![Self-host][Self-host Icon] ![Active][Active Icon] — 带网页界面的开源 SEO 审计工具，可自托管。(879★, MIT)
+- [crawlseo](https://github.com/crawlseo/crawlseo) ![Self-host][Self-host Icon] ![Active][Active Icon] — 开源 SEO 监控：Search Console + 爬虫 + Core Web Vitals 三合一。(725★, MIT)
+- [seo-audits-toolkit](https://github.com/StanGirard/seo-audits-toolkit) ![CLI][CLI Icon] — Lighthouse + 安全响应头爬虫，整站审计。(830★)
+- [search-solved-public-seo](https://github.com/searchsolved/search-solved-public-seo) ![CLI][CLI Icon] ![Active][Active Icon] — Lee Foot 的实用 Python SEO 脚本集。(425★)
+- [CrawlObserver](https://github.com/SEObserver/crawlobserver) ![CLI][CLI Icon] ![Self-host][Self-host Icon] ![Active][Active Icon] — 可自行部署的网站爬虫，通过 REST API 查看规范网址、内部链接和抓取深度。(27★, AGPL-3.0)
+- [mcp-web-validator](https://github.com/AKzar1el/mcp-web-validator) ![CLI][CLI Icon] ![Active][Active Icon] — 本地 MCP 服务，提供 HTML 和 CSS 校验、技术 SEO 审计，以及元数据、规范网址（canonical）、robots 指令和结构化数据检查。(11★, MIT)
 
 ### CI 与性能预算
 
-- [lighthouse](https://github.com/GoogleChrome/lighthouse) ![CLI][CLI Icon] ![Active][Active Icon] — Google 官方开源审计器，性能 + SEO + 最佳实践，CLI 或 CI 运行。(31k★, Apache-2.0)
-- [lighthouse-ci](https://github.com/GoogleChrome/lighthouse-ci) ![CLI][CLI Icon] ![Active][Active Icon] — 每次提交跑 Lighthouse 并在 CI 里断言预算。(7.1k★, Apache-2.0)
+- [lighthouse](https://github.com/GoogleChrome/lighthouse) ![CLI][CLI Icon] ![Active][Active Icon] — Google 官方开源审计器，性能 + SEO + 最佳实践，CLI 或 CI 运行。(31.3k★, Apache-2.0)
+- [lighthouse-ci](https://github.com/GoogleChrome/lighthouse-ci) ![CLI][CLI Icon] ![Active][Active Icon] — 每次提交跑 Lighthouse 并在 CI 里断言预算。(7.2k★, Apache-2.0)
 
 ### 爬虫框架
 
 本身不是 SEO 工具——给 JS 渲染页和定制化抽取写爬虫的标准原材料。
 
-- [scrapy](https://github.com/scrapy/scrapy) ![Active][Active Icon] — Python 爬虫框架。(65.2k★, BSD-3-Clause)
-- [brozzler](https://github.com/internetarchive/brozzler) ![Active][Active Icon] — Internet Archive 出品的分布式浏览器（Playwright）爬虫。(822★)
+- [scrapy](https://github.com/scrapy/scrapy) ![Active][Active Icon] — Python 爬虫框架。(65.7k★, BSD-3-Clause)
+- [brozzler](https://github.com/internetarchive/brozzler) ![Active][Active Icon] — Internet Archive 出品的分布式浏览器（Playwright）爬虫。(826★)
 
 ## 排名追踪
 
 - [SerpBear](https://github.com/towfiqi/serpbear) ![Self-host][Self-host Icon] ![Active][Active Icon] — 自托管排名追踪（Next.js + SQLite，Docker），无限域名/关键词，接 GSC 和 Google Ads，Slack/Telegram 告警。最常被推荐的自托管追踪器。(2.2k★, GPL-3.0)
-- [serposcope](https://github.com/serphacker/serposcope) ![Self-host][Self-host Icon] — 老牌自托管排名监控（Java），多地区、代理、验证码支持。Legacy 但久经考验。(755★, GPLv3) ⚠️ archived
-- [Seo-Panel](https://github.com/sendtogeo/Seo-Panel) ![Self-host][Self-host Icon] — 多站点 SEO 控制面板（PHP + MySQL），含排名、审计、外链监控、白标报告，适合 Agency。(138★, GPL-3.0)
+- [serposcope](https://github.com/serphacker/serposcope) ![Self-host][Self-host Icon] — 老牌自托管排名监控（Java），多地区、代理、验证码支持。Legacy 但久经考验。(753★, GPLv3) ⚠️ archived
+- [Seo-Panel](https://github.com/sendtogeo/Seo-Panel) ![Self-host][Self-host Icon] ![Active][Active Icon] — 多站点 SEO 控制面板（PHP + MySQL），含排名、审计、外链监控、白标报告，适合 Agency。(139★, GPL-3.0)
 
 ## 分析与日志
 
 ### 自托管 Web 分析
 
-- [plausible](https://github.com/plausible/analytics) ![Self-host][Self-host Icon] ![Active][Active Icon] — 轻量、无 Cookie、隐私优先的分析。(29.7k★, AGPL-3.0)
-- [matomo](https://github.com/matomo-org/matomo) ![Self-host][Self-host Icon] ![Active][Active Icon] — 自托管 Google Analytics 替代。一手数据，合规友好。(22k★, GPL-3.0)
+- [plausible](https://github.com/plausible/analytics) ![Self-host][Self-host Icon] ![Active][Active Icon] — 轻量、无 Cookie、隐私优先的分析。(30k★, AGPL-3.0)
+- [matomo](https://github.com/matomo-org/matomo) ![Self-host][Self-host Icon] ![Active][Active Icon] — 自托管 Google Analytics 替代。一手数据，合规友好。(22.1k★, GPL-3.0)
 
 ### 日志与服务器分析
 
-- [goaccess](https://github.com/allinurl/goaccess) ![CLI][CLI Icon] ![Active][Active Icon] — 实时终端日志分析器（Nginx/Apache）。从原始日志看 Googlebot 抓取、404、带宽，技术 SEO 神器。(21.1k★, MIT)
-- [OpenSearch](https://github.com/opensearch-project/OpenSearch) ![Self-host][Self-host Icon] ![Active][Active Icon] — 大规模日志与点击流查询的搜索引擎，含爬取行为分析。(13.9k★, Apache-2.0)
+- [goaccess](https://github.com/allinurl/goaccess) ![CLI][CLI Icon] ![Active][Active Icon] — 实时终端日志分析器（Nginx/Apache）。从原始日志看 Googlebot 抓取、404、带宽，技术 SEO 神器。(21.2k★, MIT)
+- [OpenSearch](https://github.com/opensearch-project/OpenSearch) ![Self-host][Self-host Icon] ![Active][Active Icon] — 大规模日志与点击流查询的搜索引擎，含爬取行为分析。(14.1k★, Apache-2.0)
 
 ## GSC 数据导出
 
-- [google-search-console-export-all](https://github.com/swalker-888/google-search-console-export-all) ![CLI][CLI Icon] — 批量 CSV 导出 Search Console 数据，绕过界面 1000 行限制。(12★)
-- [gsc-hub](https://github.com/izzipizzy/gsc-hub) ![Self-host][Self-host Icon] ![Active][Active Icon] — 本地自托管的多账号 Google Search Console 中枢：所有资源放一张表，聚合查询与页面，按站看 SEO 数据。(22★, MIT)
+- [google-search-console-export-all](https://github.com/swalker-888/google-search-console-export-all) ![CLI][CLI Icon] — 批量 CSV 导出 Search Console 数据，绕过界面 1000 行限制。(13★)
+- [gsc-hub](https://github.com/izzipizzy/gsc-hub) ![Self-host][Self-host Icon] ![Active][Active Icon] — 本地自托管的多账号 Google Search Console 中枢：所有资源放一张表，聚合查询与页面，按站看 SEO 数据。(26★, MIT)
 
 ## SERP 与关键词研究
 
 ### SERP API 与抓取器
 
-- [openserp](https://github.com/karust/openserp) ![Self-host][Self-host Icon] ![Active][Active Icon] — 自托管 SERP API，浏览器渲染的真实 Google 结果。(1.5k★, MIT)
-- [clauneck](https://github.com/serpapi/clauneck) — 从网页抓邮箱和社交账号，线索调研用。(206★, MIT)
+- [openserp](https://github.com/karust/openserp) ![Self-host][Self-host Icon] ![Active][Active Icon] — 自托管 SERP API，浏览器渲染的真实 Google 结果。(1.6k★, MIT)
+- [clauneck](https://github.com/serpapi/clauneck) — 从网页抓邮箱和社交账号，线索调研用。(205★, MIT)
 
 ### 关键词与数据工具库
 
@@ -114,37 +114,37 @@
 
 ### Agent 技能与提示词库
 
-- [claude-seo](https://github.com/AgriciDaniel/claude-seo) ![GEO/AI][GEO Icon] ![Active][Active Icon] — Claude Code 的通用 SEO 技能：25 个子技能 + 18 个子代理，覆盖审计、内容与技术 SEO。(25.2k★, MIT)
-- [geo-seo-claude](https://github.com/zubair-trabzada/geo-seo-claude) ![GEO/AI][GEO Icon] ![Active][Active Icon] — GEO 优先的 SEO 技能，专注 AI 搜索优化。(11.4k★, MIT)
-- [seomachine](https://github.com/TheCraigHewitt/seomachine) ![GEO/AI][GEO Icon] ![Active][Active Icon] — Claude Code 工作区，端到端产出 SEO 长文：从关键词到可发布草稿。(7.6k★, MIT)
-- [open-seo-mcp-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills) ![GEO/AI][GEO Icon] ![Active][Active Icon] — 免费 SEO MCP server + Claude 技能：关键词研究、排名追踪、审计，agent 直接调用。(8.4k★, MIT)
-- [notfair-plugin](https://github.com/nowork-studio/notfair-plugin) ![GEO/AI][GEO Icon] ![Active][Active Icon] — 给 AI agent 用的开源 SEO、GEO 和营销技能。(4.1k★, MIT)
-- [gtm-engineer-skills](https://github.com/onvoyage-ai/gtm-engineer-skills) ![GEO/AI][GEO Icon] ![Active][Active Icon] — Claude Code 的 AEO/GEO 技能：从标签管理角度埋好站点，让 AI 引擎引用你。(1.3k★, MIT)
-- [codex-seo](https://github.com/AgriciDaniel/codex-seo) ![GEO/AI][GEO Icon] ![Active][Active Icon] — claude-seo 套件的 Codex 版：26 个工作流 + 24 个 TOML agent。(894★)
-- [seo-audit-skill](https://github.com/JeffLi1993/seo-audit-skill) ![GEO/AI][GEO Icon] ![Active][Active Icon] — Agent skill，Python + LLM 双层审计任意 URL：robots、sitemap、canonical、H1、schema、PSI。(776★, MIT)
-- [fire-your-seo-agency](https://github.com/leopard627/fire-your-seo-agency) ![GEO/AI][GEO Icon] ![Active][Active Icon] — 一个技能审计并优化 SEO、AEO、GEO 全家桶。(987★, MIT)
-- [seo-ops](https://github.com/tigerless-labs/seo-ops) ![GEO/AI][GEO Icon] ![Active][Active Icon] — Agent skill，给一个 URL，返回爬虫视角的 SEO 基础项通过/失败报告。(986★)
-- [Seo-Promt-Master](https://github.com/umutxyp/Seo-Promt-Master) ![GEO/AI][GEO Icon] ![Active][Active Icon] — 把 Google SEO 官方文档做成的 AI 提示词库。(567★, MIT)
-- [Akii](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) ![GEO/AI][GEO Icon] — Claude Code 插件：12 个技能 + 5 个 agent，做站点审计、内容计划、结构化数据和链接检查。(79★, MIT)
+- [claude-seo](https://github.com/AgriciDaniel/claude-seo) ![GEO/AI][GEO Icon] ![Active][Active Icon] — Claude Code 的通用 SEO 技能：25 个子技能 + 18 个子代理，覆盖审计、内容与技术 SEO。(33.9k★, MIT)
+- [geo-seo-claude](https://github.com/zubair-trabzada/geo-seo-claude) ![GEO/AI][GEO Icon] ![Active][Active Icon] — GEO 优先的 SEO 技能，专注 AI 搜索优化。(12.1k★, MIT)
+- [seomachine](https://github.com/TheCraigHewitt/seomachine) ![GEO/AI][GEO Icon] ![Active][Active Icon] — Claude Code 工作区，端到端产出 SEO 长文：从关键词到可发布草稿。(7.7k★, MIT)
+- [open-seo-mcp-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills) ![GEO/AI][GEO Icon] ![Active][Active Icon] — 免费 SEO MCP server + Claude 技能：关键词研究、排名追踪、审计，agent 直接调用。(10.8k★, MIT)
+- [notfair-plugin](https://github.com/nowork-studio/notfair-plugin) ![GEO/AI][GEO Icon] ![Active][Active Icon] — 给 AI agent 用的开源 SEO、GEO 和营销技能。(4.4k★, MIT)
+- [gtm-engineer-skills](https://github.com/onvoyage-ai/gtm-engineer-skills) ![GEO/AI][GEO Icon] ![Active][Active Icon] — Claude Code 的 AEO/GEO 技能：从标签管理角度埋好站点，让 AI 引擎引用你。(1.4k★, MIT)
+- [codex-seo](https://github.com/AgriciDaniel/codex-seo) ![GEO/AI][GEO Icon] ![Active][Active Icon] — claude-seo 套件的 Codex 版：26 个工作流 + 24 个 TOML agent。(958★)
+- [seo-audit-skill](https://github.com/JeffLi1993/seo-audit-skill) ![GEO/AI][GEO Icon] ![Active][Active Icon] — Agent skill，Python + LLM 双层审计任意 URL：robots、sitemap、canonical、H1、schema、PSI。(796★, MIT)
+- [fire-your-seo-agency](https://github.com/leopard627/fire-your-seo-agency) ![GEO/AI][GEO Icon] ![Active][Active Icon] — 一个技能审计并优化 SEO、AEO、GEO 全家桶。(1k★, MIT)
+- [seo-ops](https://github.com/tigerless-labs/seo-ops) ![GEO/AI][GEO Icon] ![Active][Active Icon] — Agent skill，给一个 URL，返回爬虫视角的 SEO 基础项通过/失败报告。(994★)
+- [Seo-Promt-Master](https://github.com/umutxyp/Seo-Promt-Master) ![GEO/AI][GEO Icon] ![Active][Active Icon] — 把 Google SEO 官方文档做成的 AI 提示词库。(605★, MIT)
+- [Akii](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) ![GEO/AI][GEO Icon] ![Active][Active Icon] — Claude Code 插件：12 个技能 + 5 个 agent，做站点审计、内容计划、结构化数据和链接检查。(80★, MIT)
 
 ### GEO 平台与审计器
 
-- [GEOFlow](https://github.com/yaojingang/GEOFlow) ![Self-host][Self-host Icon] ![GEO/AI][GEO Icon] ![Active][Active Icon] — GEO 内容工程与多站点分发系统。(4k★, Apache-2.0)
-- [geo-optimizer-skill](https://github.com/Auriti-Labs/geo-optimizer-skill) ![GEO/AI][GEO Icon] ![Active][Active Icon] — AEO/GEO 审计工具包：跑完检查项，输出 AI 搜索可见性优先修复清单。(1.3k★, MIT)
-- [geolook](https://github.com/aigclink/geolook) ![GEO/AI][GEO Icon] ![Active][Active Icon] — 端到端 GEO 实现：状态分析、诊断、报告。(799★, MIT)
-- [GEORank](https://github.com/yaojingang/GEORank) ![Self-host][Self-host Icon] ![GEO/AI][GEO Icon] ![Active][Active Icon] — GEOFlow 作者出品的 GEO 排名平台：追踪站点在生成式引擎回答中的浮现。(528★, Apache-2.0)
-- [elmo](https://github.com/elmohq/elmo) ![Self-host][Self-host Icon] ![GEO/AI][GEO Icon] ![Active][Active Icon] — 开源 AEO/GEO 平台：度量并改进站点在 AI 回答中的呈现。(546★, MIT)
+- [GEOFlow](https://github.com/yaojingang/GEOFlow) ![Self-host][Self-host Icon] ![GEO/AI][GEO Icon] ![Active][Active Icon] — GEO 内容工程与多站点分发系统。(4.2k★, Apache-2.0)
+- [geo-optimizer-skill](https://github.com/Auriti-Labs/geo-optimizer-skill) ![GEO/AI][GEO Icon] ![Active][Active Icon] — AEO/GEO 审计工具包：跑完检查项，输出 AI 搜索可见性优先修复清单。(1.4k★, MIT)
+- [geolook](https://github.com/aigclink/geolook) ![GEO/AI][GEO Icon] ![Active][Active Icon] — 端到端 GEO 实现：状态分析、诊断、报告。(838★, MIT)
+- [GEORank](https://github.com/yaojingang/GEORank) ![Self-host][Self-host Icon] ![GEO/AI][GEO Icon] ![Active][Active Icon] — GEOFlow 作者出品的 GEO 排名平台：追踪站点在生成式引擎回答中的浮现。(553★, Apache-2.0)
+- [elmo](https://github.com/elmohq/elmo) ![Self-host][Self-host Icon] ![GEO/AI][GEO Icon] ![Active][Active Icon] — 开源 AEO/GEO 平台：度量并改进站点在 AI 回答中的呈现。(788★, MIT)
 - [notra](https://github.com/usenotra/notra) ![GEO/AI][GEO Icon] ![Active][Active Icon] — 问 ChatGPT、Claude、Gemini 买家会问的问题，追踪谁被引用。(256★, AGPL-3.0)
-- [AutoGEO](https://github.com/cxcscmu/AutoGEO) ![GEO/AI][GEO Icon] ![Active][Active Icon] — 学术派 GEO 框架（ICLR'26）：自动学习哪些内容编辑能搞动生成式引擎排名。(233★, MIT)
-- [searchstack-aeo](https://github.com/alexpospekhov/searchstack-aeo) ![Self-host][Self-host Icon] ![GEO/AI][GEO Icon] ![Active][Active Icon] — 面向 AI 原生站点的开源 AEO/GEO/SEO 技术栈。(112★, MIT)
+- [AutoGEO](https://github.com/cxcscmu/AutoGEO) ![GEO/AI][GEO Icon] ![Active][Active Icon] — 学术派 GEO 框架（ICLR'26）：自动学习哪些内容编辑能搞动生成式引擎排名。(241★, MIT)
+- [searchstack-aeo](https://github.com/alexpospekhov/searchstack-aeo) ![Self-host][Self-host Icon] ![GEO/AI][GEO Icon] ![Active][Active Icon] — 面向 AI 原生站点的开源 AEO/GEO/SEO 技术栈。(115★, MIT)
 
-- [CiteLadder](https://github.com/abhij1306/CiteLadder) ![Self-host][Self-host Icon] ![GEO/AI][GEO Icon] ![Active][Active Icon] — 自托管的 AI 搜索可见性追踪器：看 ChatGPT、Gemini、Claude 和 Google AI Overviews 怎么回答买家问题、点名哪些品牌、引用哪些页面，附带 MCP server。(4★, AGPL-3.0)
+- [CiteLadder](https://github.com/abhij1306/CiteLadder) ![Self-host][Self-host Icon] ![GEO/AI][GEO Icon] ![Active][Active Icon] — 自托管的 AI 搜索可见性追踪器：看 ChatGPT、Gemini、Claude 和 Google AI Overviews 怎么回答买家问题、点名哪些品牌、引用哪些页面，附带 MCP server。(5★, AGPL-3.0)
 - [Traclux](https://github.com/ZaneLau/traclux-probe) ![Self-host][Self-host Icon] ![GEO/AI][GEO Icon] ![Active][Active Icon] — 可自部署的 GEO 工作台：用 CSSM-HI 生成探针，接入配置的模型执行，再查看保存的回答和品牌分析。(0★, Apache-2.0)
 
 ### llms.txt 基础设施
 
 - [llms-txt](https://github.com/AnswerDotAI/llms-txt) ![GEO/AI][GEO Icon] ![Active][Active Icon] — llms.txt 提案本体（Answer.ai 出品）：帮语言模型读懂你站点的 markdown 地图，多数 GEO 工具为之写文件。(2.7k★, Apache-2.0)
-- [llmstxt-generator](https://github.com/firecrawl/llmstxt-generator) ![GEO/AI][GEO Icon] — Firecrawl 的生成器，把任意网站转成 llms.txt + llms-full.txt。已停更但仍是最省事的路径。(539★)
+- [llmstxt-generator](https://github.com/firecrawl/llmstxt-generator) ![GEO/AI][GEO Icon] — Firecrawl 的生成器，把任意网站转成 llms.txt + llms-full.txt。已停更但仍是最省事的路径。(540★)
 
 ## 框架与 CMS 集成
 
@@ -155,8 +155,8 @@
 ### PHP、WordPress 与 Laravel
 
 - [wordpress-seo](https://github.com/Yoast/wordpress-seo) ![Active][Active Icon] — Yoast SEO，WordPress 生态份额最大的 SEO 插件。(2k★)
-- [laravel-seo](https://github.com/ralphjsmit/laravel-seo) ![Active][Active Icon] — Laravel 应用的 SEO 处理。(871★, MIT)
-- [the-seo-framework](https://github.com/sybrew/the-seo-framework) ![Active][Active Icon] — 轻量自动化的 WordPress SEO 插件。(491★, GPL-3.0)
+- [laravel-seo](https://github.com/ralphjsmit/laravel-seo) ![Active][Active Icon] — Laravel 应用的 SEO 处理。(872★, MIT)
+- [the-seo-framework](https://github.com/sybrew/the-seo-framework) ![Active][Active Icon] — 轻量自动化的 WordPress SEO 插件。(489★, GPL-3.0)
 
 ### 静态站点生成器
 
@@ -167,25 +167,25 @@
 
 - [meta-tags](https://github.com/kpumuk/meta-tags) ![Active][Active Icon] — Ruby on Rails 的 SEO meta 标签方案。(2.8k★, MIT)
 - [nuxt-seo](https://github.com/harlan-zw/nuxt-seo) ![Active][Active Icon] — Nuxt 的全套技术 SEO 与 AEO。(1.5k★, MIT)
-- [svelte-seo](https://github.com/artiebits/svelte-seo) ![Active][Active Icon] — Svelte/SvelteKit 的 SEO meta 标签。(564★, MIT)
+- [svelte-seo](https://github.com/artiebits/svelte-seo) ![Active][Active Icon] — Svelte/SvelteKit 的 SEO meta 标签。(566★, MIT)
 
 ## 收录与站点地图
 
 - [google-indexing-script](https://github.com/goenning/google-indexing-script) ![CLI][CLI Icon] — 用 Indexing API 快速让 Google 收录你的站。(7.7k★, MIT)
-- [next-sitemap](https://github.com/iamvishnusankar/next-sitemap) ![Active][Active Icon] — Next.js 的 sitemap 和 robots.txt 生成器。(3.8k★, MIT)
+- [next-sitemap](https://github.com/iamvishnusankar/next-sitemap) ![Active][Active Icon] — Next.js 的 sitemap 和 robots.txt 生成器。(3.7k★, MIT)
 - [laravel-sitemap](https://github.com/spatie/laravel-sitemap) ![Active][Active Icon] — Laravel 站点地图生成。(2.6k★, MIT)
-- [jekyll-sitemap](https://github.com/jekyll/jekyll-sitemap) — Jekyll 站点地图插件。(981★, MIT)
+- [jekyll-sitemap](https://github.com/jekyll/jekyll-sitemap) — Jekyll 站点地图插件。(982★, MIT)
 
 ## CLI 工具集
 
-- [zens-ink](https://github.com/ZensInk/zens-ink-seo-package) ![CLI][CLI Icon] ![Active][Active Icon] — 本组织维护。零依赖 Python CLI，19 个工具：关键词挖掘、SERP 难度评分、技术站点审计、16 维度 GEO 评分。PyPI 包名 `zens-ink`。(54★, MIT)
+- [zens-ink](https://github.com/ZensInk/zens-ink-seo-package) ![CLI][CLI Icon] ![Active][Active Icon] — 本组织维护。零依赖 Python CLI，19 个工具：关键词挖掘、SERP 难度评分、技术站点审计、16 维度 GEO 评分。PyPI 包名 `zens-ink`。(60★, MIT)
 
 ## 其他精选清单
 
-- [awesome-seo (bmpi-dev)](https://github.com/bmpi-dev/awesome-seo) ![Active][Active Icon] — Google SEO 研究与流量变现资源。(2.8k★, MIT)
+- [awesome-seo (bmpi-dev)](https://github.com/bmpi-dev/awesome-seo) ![Active][Active Icon] — Google SEO 研究与流量变现资源。(2.9k★, MIT)
 - [search-engine-optimization](https://github.com/marcobiedermann/search-engine-optimization) — 清单式 SEO 资源合集。(2.8k★, MIT)
-- [awesome-seo-tools (serpapi)](https://github.com/serpapi/awesome-seo-tools) ![Active][Active Icon] — SEO 工具精选，含商业工具。(1.1k★)
-- [awesome-seo (teles)](https://github.com/teles/awesome-seo) ![Active][Active Icon] — 通用 SEO 链接精选。(886★)
+- [awesome-seo-tools (serpapi)](https://github.com/serpapi/awesome-seo-tools) ![Active][Active Icon] — SEO 工具精选，含商业工具。(1.2k★)
+- [awesome-seo (teles)](https://github.com/teles/awesome-seo) ![Active][Active Icon] — 通用 SEO 链接精选。(897★)
 
 ## 推荐组合
 
