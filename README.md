@@ -68,6 +68,7 @@ Star counts, activity badges and archive flags are refreshed automatically every
 - [seo-audits-toolkit](https://github.com/StanGirard/seo-audits-toolkit) ![CLI][CLI Icon] — Lighthouse and security-header crawler that audits whole sites. (824★)
 - [search-solved-public-seo](https://github.com/searchsolved/search-solved-public-seo) ![CLI][CLI Icon] ![Active][Active Icon] — Collection of practical Python SEO scripts by Lee Foot. (420★)
 - [CrawlObserver](https://github.com/SEObserver/crawlobserver) ![CLI][CLI Icon] ![Self-host][Self-host Icon] — Inspect canonical URLs, internal links and crawl depth in a self-hosted crawler with a REST API. (23★, AGPL-3.0)
+- [mcp-web-validator](https://github.com/AKzar1el/mcp-web-validator) ![CLI][CLI Icon] — Local MCP server for HTML and CSS validation, technical SEO audits, metadata, canonical/robots and structured-data checks. (11★, MIT)
 
 ### CI & Performance Budgets
 
