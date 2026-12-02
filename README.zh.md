@@ -61,6 +61,7 @@
 - [search-solved-public-seo](https://github.com/searchsolved/search-solved-public-seo) ![CLI][CLI Icon] ![Active][Active Icon] — Lee Foot 的实用 Python SEO 脚本集。(425★)
 - [CrawlObserver](https://github.com/SEObserver/crawlobserver) ![CLI][CLI Icon] ![Self-host][Self-host Icon] ![Active][Active Icon] — 可自行部署的网站爬虫，通过 REST API 查看规范网址、内部链接和抓取深度。(27★, AGPL-3.0)
 - [mcp-web-validator](https://github.com/AKzar1el/mcp-web-validator) ![CLI][CLI Icon] ![Active][Active Icon] — 本地 MCP 服务，提供 HTML 和 CSS 校验、技术 SEO 审计，以及元数据、规范网址（canonical）、robots 指令和结构化数据检查。(11★, MIT)
+- [SEO Evidence Audit](https://github.com/mehediinsights/seo-evidence-audit) ![CLI][CLI Icon] — 离线 Python 命令行工具，校验本地 HTML 快照和已采集的 HTTP 证据，按检查项导出 JSON 和 CSV 报告，无需额外依赖或 API 密钥。(0★, MIT)
 
 ### CI 与性能预算
 
