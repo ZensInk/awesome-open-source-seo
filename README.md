@@ -194,6 +194,7 @@ The newest category. These tools measure and improve how sites appear in AI answ
 - [search-engine-optimization](https://github.com/marcobiedermann/search-engine-optimization) — Checklist-style collection of SEO resources. (2.8k★, MIT)
 - [awesome-seo-tools (serpapi)](https://github.com/serpapi/awesome-seo-tools) ![Active][Active Icon] — Curated list of SEO tools, includes commercial ones. (1.2k★)
 - [awesome-seo (teles)](https://github.com/teles/awesome-seo) ![Active][Active Icon] — General curated list of SEO links. (897★)
+- [open-source-seo-tools](https://github.com/realtimegb/open-source-seo-tools) - 102 maintained open-source SEO, AEO and MCP tools, refreshed daily from GitHub (stale and archived repos dropped), with a searchable directory at search.tools.
 
 ## Recommended Stacks
 
