@@ -66,6 +66,7 @@
 
 - [lighthouse](https://github.com/GoogleChrome/lighthouse) ![CLI][CLI Icon] ![Active][Active Icon] — Google 官方开源审计器，性能 + SEO + 最佳实践，CLI 或 CI 运行。(31.3k★, Apache-2.0)
 - [lighthouse-ci](https://github.com/GoogleChrome/lighthouse-ci) ![CLI][CLI Icon] ![Active][Active Icon] — 每次提交跑 Lighthouse 并在 CI 里断言预算。(7.2k★, Apache-2.0)
+- [Web Growth Guard](https://github.com/autominhlinh/web-growth-guard) ![CLI][CLI Icon] — 在 CI 中将导出的 HTML 与已审核的基线对比，在合并前发现误加的 noindex、变更的规范链接和缺失的 hreflang 回链。 (5★, MIT)
 
 ### 爬虫框架
 
