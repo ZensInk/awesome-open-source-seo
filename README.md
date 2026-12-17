@@ -74,6 +74,7 @@ Star counts, activity badges and archive flags are refreshed automatically every
 
 - [lighthouse](https://github.com/GoogleChrome/lighthouse) ![CLI][CLI Icon] ![Active][Active Icon] — Google's official open-source auditor for performance, SEO, and best practices. Runs from CLI or CI. (31.3k★, Apache-2.0)
 - [lighthouse-ci](https://github.com/GoogleChrome/lighthouse-ci) ![CLI][CLI Icon] ![Active][Active Icon] — Runs Lighthouse on every commit and asserts budgets in CI. (7.2k★, Apache-2.0)
+- [Web Growth Guard](https://github.com/autominhlinh/web-growth-guard) ![CLI][CLI Icon] — Compares exported HTML with a reviewed baseline in CI to catch unintended noindex directives, changed canonicals and missing hreflang return links before merge. (5★, MIT)
 
 ### Crawler Frameworks
 
