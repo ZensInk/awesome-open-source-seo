@@ -96,6 +96,7 @@
 
 - [google-search-console-export-all](https://github.com/swalker-888/google-search-console-export-all) ![CLI][CLI Icon] — 批量 CSV 导出 Search Console 数据，绕过界面 1000 行限制。(13★)
 - [gsc-hub](https://github.com/izzipizzy/gsc-hub) ![Self-host][Self-host Icon] ![Active][Active Icon] — 本地自托管的多账号 Google Search Console 中枢：所有资源放一张表，聚合查询与页面，按站看 SEO 数据。(26★, MIT)
+- [Google Search Console Skill](https://github.com/AceDataCloud/Skills/tree/main/skills/google-search-console) — 通过 Google OAuth 读取 Search Console 的搜索指标、站点地图和索引状态。 (18★, Apache-2.0)
 
 ## SERP 与关键词研究
 
