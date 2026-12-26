@@ -69,7 +69,8 @@ Star counts, activity badges and archive flags are refreshed automatically every
 - [search-solved-public-seo](https://github.com/searchsolved/search-solved-public-seo) ![CLI][CLI Icon] ![Active][Active Icon] — Collection of practical Python SEO scripts by Lee Foot. (425★)
 - [CrawlObserver](https://github.com/SEObserver/crawlobserver) ![CLI][CLI Icon] ![Self-host][Self-host Icon] ![Active][Active Icon] — Inspect canonical URLs, internal links and crawl depth in a self-hosted crawler with a REST API. (27★, AGPL-3.0)
 - [mcp-web-validator](https://github.com/AKzar1el/mcp-web-validator) ![CLI][CLI Icon] ![Active][Active Icon] — Local MCP server for HTML and CSS validation, technical SEO audits, metadata, canonical/robots and structured-data checks. (11★, MIT)
-
+- [Shopify & GMC Feed/Schema Auditor](https://apify.com/hadj_studio/shopify-gmc-feed-schema-auditor) — Automated Shopify & Google Merchant Center SEO, GTIN, price/schema mismatch, and policy-risk auditor as a live Apify Actor and Remote MCP Server ([GitHub](https://github.com/hadjsaidaissa8-ctrl/hadj-studio-automation-kit)).
+- 
 ### CI & Performance Budgets
 
 - [lighthouse](https://github.com/GoogleChrome/lighthouse) ![CLI][CLI Icon] ![Active][Active Icon] — Google's official open-source auditor for performance, SEO, and best practices. Runs from CLI or CI. (31.3k★, Apache-2.0)
