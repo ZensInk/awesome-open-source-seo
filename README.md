@@ -117,7 +117,7 @@ Not SEO tools per se — the standard raw material for building custom crawlers 
 ### Keyword & Data Toolkits
 
 - [advertools](https://github.com/eliasdabbas/advertools) ![CLI][CLI Icon] ![Active][Active Icon] — Online-marketing productivity and analysis library: crawling, SERP analysis, keyword processing. (1.5k★, MIT)
-
+- [amazon-listing-suppression-guard](https://github.com/VelvetJourneys/amazon-listing-suppression-guard) ![Self-host][Self-host Icon] ![Active][Active Icon] — Browser-local Amazon 249-byte UTF-8 EU backend keyword linter (EN/DE/FR/ES/IT/PL), 75-char title splitter, and 50-SKU main-image pixel auditor with zero server uploads. (0★, MIT)
 ## GEO & AI Search Visibility
 
 The newest category. These tools measure and improve how sites appear in AI answers, not just blue links.
