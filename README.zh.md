@@ -136,6 +136,7 @@
 - [geolook](https://github.com/aigclink/geolook) ![GEO/AI][GEO Icon] ![Active][Active Icon] — 端到端 GEO 实现：状态分析、诊断、报告。(838★, MIT)
 - [GEORank](https://github.com/yaojingang/GEORank) ![Self-host][Self-host Icon] ![GEO/AI][GEO Icon] ![Active][Active Icon] — GEOFlow 作者出品的 GEO 排名平台：追踪站点在生成式引擎回答中的浮现。(553★, Apache-2.0)
 - [elmo](https://github.com/elmohq/elmo) ![Self-host][Self-host Icon] ![GEO/AI][GEO Icon] ![Active][Active Icon] — 开源 AEO/GEO 平台：度量并改进站点在 AI 回答中的呈现。(788★, MIT)
+- [Canonry](https://github.com/Canonry/canonry) ![CLI][CLI Icon] ![Self-host][Self-host Icon] ![GEO/AI][GEO Icon] — 自托管 AEO 平台，汇总 AI 回答中的品牌提及、服务端 AI 爬虫及用户触发的抓取请求、AI 引荐流量、搜索和站点分析、自然搜索与付费广告表现，并支持 Agent 进行审计和执行经批准的操作。(239★, MIT)
 - [notra](https://github.com/usenotra/notra) ![GEO/AI][GEO Icon] ![Active][Active Icon] — 问 ChatGPT、Claude、Gemini 买家会问的问题，追踪谁被引用。(256★, AGPL-3.0)
 - [AutoGEO](https://github.com/cxcscmu/AutoGEO) ![GEO/AI][GEO Icon] ![Active][Active Icon] — 学术派 GEO 框架（ICLR'26）：自动学习哪些内容编辑能搞动生成式引擎排名。(241★, MIT)
 - [searchstack-aeo](https://github.com/alexpospekhov/searchstack-aeo) ![Self-host][Self-host Icon] ![GEO/AI][GEO Icon] ![Active][Active Icon] — 面向 AI 原生站点的开源 AEO/GEO/SEO 技术栈。(115★, MIT)
